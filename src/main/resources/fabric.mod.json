@@ -1,0 +1,21 @@
+{
+ "schemaVersion": 1,
+ "id": "dondevilfruits",
+ "version": "${version}",
+ "name": "Don Devil Fruits",
+ "environment": "*",
+ "entrypoints": {
+  "main": [
+   "dev.dondevil.DonDevilFruits"
+  ],
+  "client": [
+   "dev.dondevil.client.DonDevilClient"
+  ]
+ },
+ "depends": {
+  "fabricloader": ">=0.17.3",
+  "minecraft": "1.21.11",
+  "java": ">=21",
+  "fabric-api": "*"
+ }
+}
